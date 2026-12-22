@@ -30,8 +30,20 @@ python student_data_processing.py
 - `students.csv`: sample input with five students (`id,name,math,science,english,computer`).
 - `sample_api.json`: fallback user data for ids 1–5, saved from the same API.
 - `combined_students.json`: generated output.
-- `output.txt` and `output_screenshot.png`: console output from a test run.
+- `output.txt`: full console output from a test run.
+- `output_1_console.png`, `output_2_summary.png`, `output_3_json.png`: the three output screenshots.
+- `output_screenshot.png`: the combined console screenshot from the first run.
 
-### Output screenshot
+### Output screenshots
 
-![Experiment 1 output](Experiment-1-Student-Data-Processing/output_screenshot.png)
+1. Console summary table
+
+![Output 1 - console summary table](Experiment-1-Student-Data-Processing/output_1_console.png)
+
+2. Topper and saved file
+
+![Output 2 - topper and saved file](Experiment-1-Student-Data-Processing/output_2_summary.png)
+
+3. Combined JSON (first student)
+
+![Output 3 - combined_students.json](Experiment-1-Student-Data-Processing/output_3_json.png)
