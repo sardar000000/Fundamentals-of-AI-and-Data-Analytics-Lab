@@ -7,6 +7,7 @@ Lab programs for the Fundamentals of Artificial Intelligence & Data Analytics la
 | No. | Experiment | Folder |
 |---|---|---|
 | 1 | Student data processing with CSV input and a REST API | [Experiment-1-Student-Data-Processing](Experiment-1-Student-Data-Processing/) (output and screenshot inside) |
+| 2 | Data cleaning and analysis (Titanic dataset) | [Experiment-2-Data-Cleaning-and-Analysis](Experiment-2-Data-Cleaning-and-Analysis/) (output screenshots inside) |
 
 ## Experiment 1 - Student Data Processing
 

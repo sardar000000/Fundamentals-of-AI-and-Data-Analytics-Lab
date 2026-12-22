@@ -1,0 +1,157 @@
+$ python "Pritham Sardar.py"
+Pritham Sardar
+Downloaded dataset from URL
+
+============================================================
+2. INSPECTING THE DATA
+============================================================
+Shape (rows, columns): (891, 12)
+
+First 5 rows:
+   PassengerId  Survived  Pclass                                               Name     Sex   Age  SibSp  Parch            Ticket     Fare Cabin Embarked
+0            1         0       3                            Braund, Mr. Owen Harris    male  22.0      1      0         A/5 21171   7.2500   NaN        S
+1            2         1       1  Cumings, Mrs. John Bradley (Florence Briggs Th...  female  38.0      1      0          PC 17599  71.2833   C85        C
+2            3         1       3                             Heikkinen, Miss. Laina  female  26.0      0      0  STON/O2. 3101282   7.9250   NaN        S
+3            4         1       1       Futrelle, Mrs. Jacques Heath (Lily May Peel)  female  35.0      1      0            113803  53.1000  C123        S
+4            5         0       3                           Allen, Mr. William Henry    male  35.0      0      0            373450   8.0500   NaN        S
+
+Info:
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 891 entries, 0 to 890
+Data columns (total 12 columns):
+ #   Column       Non-Null Count  Dtype  
+---  ------       --------------  -----  
+ 0   PassengerId  891 non-null    int64  
+ 1   Survived     891 non-null    int64  
+ 2   Pclass       891 non-null    int64  
+ 3   Name         891 non-null    object 
+ 4   Sex          891 non-null    object 
+ 5   Age          714 non-null    float64
+ 6   SibSp        891 non-null    int64  
+ 7   Parch        891 non-null    int64  
+ 8   Ticket       891 non-null    object 
+ 9   Fare         891 non-null    float64
+ 10  Cabin        204 non-null    object 
+ 11  Embarked     889 non-null    object 
+dtypes: float64(2), int64(5), object(5)
+memory usage: 83.7+ KB
+
+Statistical summary:
+       PassengerId    Survived      Pclass         Age       SibSp       Parch        Fare
+count   891.000000  891.000000  891.000000  714.000000  891.000000  891.000000  891.000000
+mean    446.000000    0.383838    2.308642   29.699118    0.523008    0.381594   32.204208
+std     257.353842    0.486592    0.836071   14.526497    1.102743    0.806057   49.693429
+min       1.000000    0.000000    1.000000    0.420000    0.000000    0.000000    0.000000
+25%     223.500000    0.000000    2.000000   20.125000    0.000000    0.000000    7.910400
+50%     446.000000    0.000000    3.000000   28.000000    0.000000    0.000000   14.454200
+75%     668.500000    1.000000    3.000000   38.000000    1.000000    0.000000   31.000000
+max     891.000000    1.000000    3.000000   80.000000    8.000000    6.000000  512.329200
+
+Missing values per column:
+PassengerId      0
+Survived         0
+Pclass           0
+Name             0
+Sex              0
+Age            177
+SibSp            0
+Parch            0
+Ticket           0
+Fare             0
+Cabin          687
+Embarked         2
+dtype: int64
+
+Duplicate rows: 0
+
+============================================================
+3. CLEANING THE DATA
+============================================================
+Missing values after filling: 0
+Duplicates removed: 0
+
+Data types after conversion:
+PassengerId       int64
+Survived           bool
+Pclass         category
+Name             object
+Sex            category
+Age               int64
+SibSp             int64
+Parch             int64
+Ticket           object
+Fare            float64
+Cabin            object
+Embarked       category
+dtype: object
+
+============================================================
+4. FILTERING
+============================================================
+First-class female passengers: 94
+Children (<12) who survived: 39
+                                                Name  Age Pclass
+10                   Sandstrom, Miss. Marguerite Rut    4      3
+43          Laroche, Miss. Simonne Marie Anne Andree    3      2
+58                      West, Miss. Constance Mirium    5      2
+78                     Caldwell, Master. Alden Gates    0      2
+165  Goldsmith, Master. Frank John William "Frankie"    9      3
+
+============================================================
+5. SORTING
+============================================================
+Top 5 highest fares:
+                                   Name Pclass      Fare
+737              Lesurer, Mr. Gustave J      1  512.3292
+679  Cardeza, Mr. Thomas Drake Martinez      1  512.3292
+258                    Ward, Miss. Anna      1  512.3292
+438                   Fortune, Mr. Mark      1  263.0000
+88           Fortune, Miss. Mabel Helen      1  263.0000
+
+Oldest 5 passengers:
+                                     Name  Age
+630  Barkworth, Mr. Algernon Henry Wilson   80
+851                   Svensson, Mr. Johan   74
+493               Artagaveytia, Mr. Ramon   71
+96              Goldschmidt, Mr. George B   71
+672           Mitchell, Mr. Henry Michael   70
+
+============================================================
+6. GROUPING & AGGREGATION
+============================================================
+Survival rate by sex:
+Sex
+female    0.742
+male      0.189
+Name: Survived, dtype: float64
+
+Survival rate by class:
+Pclass
+1    0.630
+2    0.473
+3    0.242
+Name: Survived, dtype: float64
+
+Class-wise summary:
+        passengers  avg_age  avg_fare  max_fare
+Pclass                                         
+1              216    36.81     84.15    512.33
+2              184    29.74     20.66     73.50
+3              491    25.91     13.68     69.55
+
+Survival rate by Sex and Class:
+Pclass      1      2      3
+Sex                        
+female  0.968  0.921  0.500
+male    0.369  0.157  0.135
+
+============================================================
+7. NUMPY VECTORISED vs PYTHON LOOP
+============================================================
+Number of values: 891000
+Python loop time : 0.15714 seconds
+NumPy time       : 0.00296 seconds
+NumPy is about 53x faster
+Results identical: True
+
+Cleaned data saved to 'titanic_cleaned.csv'
