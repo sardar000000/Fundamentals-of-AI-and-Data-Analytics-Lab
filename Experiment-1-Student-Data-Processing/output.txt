@@ -1,0 +1,12 @@
+$ python student_data_processing.py
+ID  Name            Total  %       Grade  Result  City
+--------------------------------------------------------------
+1   Asha Reddy      344    86.0    A      Pass    Gwenborough
+2   Ravi Kumar      256    64.0    C      Pass    Wisokyburgh
+3   Meena Rao       370    92.5    A+     Pass    McKenziehaven
+4   Kiran Varma     185    46.25   F      Fail    South Elvis
+5   Sana Khan       301    75.25   B      Pass    Roscoeview
+
+Topper: Meena Rao (370/400)
+Data source used: API
+Combined result saved to 'combined_students.json'

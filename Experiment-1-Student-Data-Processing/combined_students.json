@@ -1,0 +1,107 @@
+[
+    {
+        "id": 1,
+        "name": "Asha Reddy",
+        "marks": {
+            "math": 88,
+            "science": 92,
+            "english": 79,
+            "computer": 85
+        },
+        "total": 344,
+        "percentage": 86.0,
+        "grade": "A",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Sincere@april.biz",
+            "phone": "1-770-736-8031 x56442",
+            "city": "Gwenborough",
+            "company": "Romaguera-Crona",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Ravi Kumar",
+        "marks": {
+            "math": 65,
+            "science": 58,
+            "english": 72,
+            "computer": 61
+        },
+        "total": 256,
+        "percentage": 64.0,
+        "grade": "C",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Shanna@melissa.tv",
+            "phone": "010-692-6593 x09125",
+            "city": "Wisokyburgh",
+            "company": "Deckow-Crist",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Meena Rao",
+        "marks": {
+            "math": 94,
+            "science": 89,
+            "english": 91,
+            "computer": 96
+        },
+        "total": 370,
+        "percentage": 92.5,
+        "grade": "A+",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Nathan@yesenia.net",
+            "phone": "1-463-123-4447",
+            "city": "McKenziehaven",
+            "company": "Romaguera-Jacobson",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 4,
+        "name": "Kiran Varma",
+        "marks": {
+            "math": 45,
+            "science": 52,
+            "english": 48,
+            "computer": 40
+        },
+        "total": 185,
+        "percentage": 46.25,
+        "grade": "F",
+        "result": "Fail",
+        "extra_info": {
+            "email": "Julianne.OConner@kory.org",
+            "phone": "493-170-9623 x156",
+            "city": "South Elvis",
+            "company": "Robel-Corkery",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 5,
+        "name": "Sana Khan",
+        "marks": {
+            "math": 76,
+            "science": 81,
+            "english": 70,
+            "computer": 74
+        },
+        "total": 301,
+        "percentage": 75.25,
+        "grade": "B",
+        "result": "Pass",
+        "extra_info": {
+            "email": "Lucio_Hettinger@annie.ca",
+            "phone": "(254)954-1289",
+            "city": "Roscoeview",
+            "company": "Keebler LLC",
+            "data_source": "API"
+        }
+    }
+]
