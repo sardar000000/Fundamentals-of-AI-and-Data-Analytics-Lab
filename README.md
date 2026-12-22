@@ -10,7 +10,7 @@ Lab programs for the Fundamentals of Artificial Intelligence & Data Analytics la
 
 ## Experiment 1 - Student Data Processing
 
-Reads student marks from `students.csv`, calculates total, percentage, grade and pass/fail status, fetches extra details (email, phone, city, company) from `https://jsonplaceholder.typicode.com/users/{id}`, and saves the combined result to `combined_students.json`. If the API is unavailable, the program uses `sample_api.json` instead.
+Reads student marks from `students.csv`, calculates total, percentage, grade and pass/fail status, fetches extra details (email, phone, city, company) from `https://jsonplaceholder.typicode.com/users/{id}`, and saves the combined result to `combined_students.json`. If the API is unavailable, the program uses `sample_api.json` instead. If `students.csv` is missing, the program creates it from the sample marks in the code.
 
 ### Requirements
 
@@ -21,29 +21,29 @@ Reads student marks from `students.csv`, calculates total, percentage, grade and
 
 ```bash
 cd Experiment-1-Student-Data-Processing
-python student_data_processing.py
+python program1.py
 ```
 
 ### Files
 
-- `student_data_processing.py`: the program.
-- `students.csv`: sample input with five students (`id,name,math,science,english,computer`).
-- `sample_api.json`: fallback user data for ids 1–5, saved from the same API.
+- `program1.py`: the program. It prints the student name and roll number at the top of the console output.
+- `students.csv`: input marks for six students (`id,name,math,science,english,computer`).
+- `sample_api.json`: fallback user data for ids 1–6, saved from the same API.
 - `combined_students.json`: generated output.
-- `output.txt`: full console output from a test run.
-- `output_1_console.png`, `output_2_summary.png`, `output_3_json.png`: the three output screenshots.
-- `output_screenshot.png`: the combined console screenshot from the first run.
+- `output.txt`: full console output from the test run.
+- `output_1_run.png`: screenshot of the console run.
+- `output_2_json.png` and `output_3_json.png`: screenshots of the first three and last three students in `combined_students.json`.
 
 ### Output screenshots
 
-1. Console summary table
+1. Console run
 
-![Output 1 - console summary table](Experiment-1-Student-Data-Processing/output_1_console.png)
+![Output 1 - console run](Experiment-1-Student-Data-Processing/output_1_run.png)
 
-2. Topper and saved file
+2. combined_students.json (students 1–3)
 
-![Output 2 - topper and saved file](Experiment-1-Student-Data-Processing/output_2_summary.png)
+![Output 2 - combined_students.json part 1](Experiment-1-Student-Data-Processing/output_2_json.png)
 
-3. Combined JSON (first student)
+3. combined_students.json (students 4–6)
 
-![Output 3 - combined_students.json](Experiment-1-Student-Data-Processing/output_3_json.png)
+![Output 3 - combined_students.json part 2](Experiment-1-Student-Data-Processing/output_3_json.png)

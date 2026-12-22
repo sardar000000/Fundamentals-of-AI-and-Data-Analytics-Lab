@@ -1,12 +1,16 @@
-$ python student_data_processing.py
+$ python program1.py
+Student: Pritham Sardar
+Roll No: 25MVCSMR0602
+
 ID  Name            Total  %       Grade  Result  City
 --------------------------------------------------------------
-1   Asha Reddy      344    86.0    A      Pass    Gwenborough
-2   Ravi Kumar      256    64.0    C      Pass    Wisokyburgh
-3   Meena Rao       370    92.5    A+     Pass    McKenziehaven
-4   Kiran Varma     185    46.25   F      Fail    South Elvis
-5   Sana Khan       301    75.25   B      Pass    Roscoeview
+1   Aarav Sharma    354    88.5    A      Pass    Gwenborough
+2   Fatima Khan     315    78.75   B      Pass    Wisokyburgh
+3   Rohit Verma     205    51.25   D      Pass    McKenziehaven
+4   Sneha Reddy     371    92.75   A+     Pass    South Elvis
+5   Imran Ali       258    64.5    C      Pass    Roscoeview
+6   Priya Nair      164    41.0    F      Fail    South Christy
 
-Topper: Meena Rao (370/400)
+Topper: Sneha Reddy (371/400)
 Data source used: API
 Combined result saved to 'combined_students.json'

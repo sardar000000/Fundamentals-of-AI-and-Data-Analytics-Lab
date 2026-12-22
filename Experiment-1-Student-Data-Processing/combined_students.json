@@ -1,15 +1,15 @@
 [
     {
         "id": 1,
-        "name": "Asha Reddy",
+        "name": "Aarav Sharma",
         "marks": {
             "math": 88,
             "science": 92,
             "english": 79,
-            "computer": 85
+            "computer": 95
         },
-        "total": 344,
-        "percentage": 86.0,
+        "total": 354,
+        "percentage": 88.5,
         "grade": "A",
         "result": "Pass",
         "extra_info": {
@@ -22,16 +22,16 @@
     },
     {
         "id": 2,
-        "name": "Ravi Kumar",
+        "name": "Fatima Khan",
         "marks": {
-            "math": 65,
-            "science": 58,
-            "english": 72,
-            "computer": 61
+            "math": 76,
+            "science": 81,
+            "english": 88,
+            "computer": 70
         },
-        "total": 256,
-        "percentage": 64.0,
-        "grade": "C",
+        "total": 315,
+        "percentage": 78.75,
+        "grade": "B",
         "result": "Pass",
         "extra_info": {
             "email": "Shanna@melissa.tv",
@@ -43,16 +43,16 @@
     },
     {
         "id": 3,
-        "name": "Meena Rao",
+        "name": "Rohit Verma",
         "marks": {
-            "math": 94,
-            "science": 89,
-            "english": 91,
-            "computer": 96
+            "math": 45,
+            "science": 52,
+            "english": 60,
+            "computer": 48
         },
-        "total": 370,
-        "percentage": 92.5,
-        "grade": "A+",
+        "total": 205,
+        "percentage": 51.25,
+        "grade": "D",
         "result": "Pass",
         "extra_info": {
             "email": "Nathan@yesenia.net",
@@ -64,17 +64,17 @@
     },
     {
         "id": 4,
-        "name": "Kiran Varma",
+        "name": "Sneha Reddy",
         "marks": {
-            "math": 45,
-            "science": 52,
-            "english": 48,
-            "computer": 40
+            "math": 95,
+            "science": 93,
+            "english": 89,
+            "computer": 94
         },
-        "total": 185,
-        "percentage": 46.25,
-        "grade": "F",
-        "result": "Fail",
+        "total": 371,
+        "percentage": 92.75,
+        "grade": "A+",
+        "result": "Pass",
         "extra_info": {
             "email": "Julianne.OConner@kory.org",
             "phone": "493-170-9623 x156",
@@ -85,22 +85,43 @@
     },
     {
         "id": 5,
-        "name": "Sana Khan",
+        "name": "Imran Ali",
         "marks": {
-            "math": 76,
-            "science": 81,
-            "english": 70,
-            "computer": 74
+            "math": 63,
+            "science": 58,
+            "english": 71,
+            "computer": 66
         },
-        "total": 301,
-        "percentage": 75.25,
-        "grade": "B",
+        "total": 258,
+        "percentage": 64.5,
+        "grade": "C",
         "result": "Pass",
         "extra_info": {
             "email": "Lucio_Hettinger@annie.ca",
             "phone": "(254)954-1289",
             "city": "Roscoeview",
             "company": "Keebler LLC",
+            "data_source": "API"
+        }
+    },
+    {
+        "id": 6,
+        "name": "Priya Nair",
+        "marks": {
+            "math": 34,
+            "science": 41,
+            "english": 50,
+            "computer": 39
+        },
+        "total": 164,
+        "percentage": 41.0,
+        "grade": "F",
+        "result": "Fail",
+        "extra_info": {
+            "email": "Karley_Dach@jasper.info",
+            "phone": "1-477-935-8478 x6430",
+            "city": "South Christy",
+            "company": "Considine-Lockman",
             "data_source": "API"
         }
     }
