@@ -19,7 +19,7 @@ If `titanic.csv` is not in the folder, the program downloads it from the URL in 
 
 ## Files
 
-- `Pritham Sardar.py`: the program. It prints the name as the first line of the output.
+- `Pritham Sardar.py`: the program. It prints your name as the first line of the output.
 - `titanic.csv`: the input dataset (891 passengers), saved by the program.
 - `titanic_cleaned.csv`: the cleaned dataset written by the program.
 - `output.txt`: full console output from the test run.

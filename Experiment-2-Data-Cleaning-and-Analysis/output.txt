@@ -149,9 +149,9 @@ male    0.369  0.157  0.135
 7. NUMPY VECTORISED vs PYTHON LOOP
 ============================================================
 Number of values: 891000
-Python loop time : 0.15714 seconds
-NumPy time       : 0.00296 seconds
-NumPy is about 53x faster
+Python loop time : 0.13340 seconds
+NumPy time       : 0.00572 seconds
+NumPy is about 23x faster
 Results identical: True
 
 Cleaned data saved to 'titanic_cleaned.csv'
