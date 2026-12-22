@@ -1,6 +1,7 @@
 import csv
 import json
 import os
+import sys
 
 import requests
 
@@ -9,8 +10,7 @@ SAMPLE_API_FILE = "sample_api.json"
 OUTPUT_FILE = "combined_students.json"
 API_URL = "https://jsonplaceholder.typicode.com/users/{}"
 SUBJECTS = ["math", "science", "english", "computer"]
-STUDENT_NAME = "Pritham Sardar"
-ROLL_NO = "25MVCSMR0602"
+DEFAULT_NAME = "Pritham Sardar"   # used when no name is given on the command line
 
 # Sample marks, used to create students.csv if the file is not there
 SAMPLE_CSV = """id,name,math,science,english,computer
@@ -128,8 +128,8 @@ def main():
     save_json(students, OUTPUT_FILE)
 
     # Console summary
-    print(f"Student: {STUDENT_NAME}")
-    print(f"Roll No: {ROLL_NO}")
+    name = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_NAME
+    print(name)
     print()
     print(f"{'ID':<4}{'Name':<16}{'Total':<7}{'%':<8}{'Grade':<7}{'Result':<8}{'City'}")
     print("-" * 62)

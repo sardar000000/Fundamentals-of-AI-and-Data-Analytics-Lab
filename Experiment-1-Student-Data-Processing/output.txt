@@ -1,6 +1,5 @@
 $ python program1.py
-Student: Pritham Sardar
-Roll No: 25MVCSMR0602
+Pritham Sardar
 
 ID  Name            Total  %       Grade  Result  City
 --------------------------------------------------------------
