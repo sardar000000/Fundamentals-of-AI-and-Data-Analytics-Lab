@@ -1,4 +1,4 @@
-$ python program1.py "Pritham Sardar"
+$ python "Pritham Sardar.py"
 Pritham Sardar
 
 ID  Name            Total  %       Grade  Result  City

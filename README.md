@@ -21,14 +21,12 @@ Reads student marks from `students.csv`, calculates total, percentage, grade and
 
 ```bash
 cd Experiment-1-Student-Data-Processing
-python program1.py "Pritham Sardar"
+python "Pritham Sardar.py"
 ```
-
-Without the name argument, the program uses the default name `Pritham Sardar`.
 
 ### Files
 
-- `program1.py`: the program. It prints the student name as the first line of the console output. The name can be given on the command line (`python program1.py "Name"`); without it, the program uses `Pritham Sardar`.
+- `Pritham Sardar.py`: the program. It prints the student name as the first line of the console output.
 - `students.csv`: input marks for six students (`id,name,math,science,english,computer`).
 - `sample_api.json`: fallback user data for ids 1–6, saved from the same API.
 - `combined_students.json`: generated output.
